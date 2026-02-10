@@ -8,19 +8,6 @@ A curated portfolio of my data science / analytics work (end-to-end: problem fra
 
 ---
 
-## Project
-
-<p align="left">
-  <img src="Images/get-my-payment.jpg" alt="Used Car" width="300">
-</p>
-
-### [Payment Acceptance Analysis](https://github.com/stella-c-sim/Payment-Acceptance-EDA)
-**Goal:** Find insights from dataset and make recommendations on how to improve the payment acceptance rate
-
-**Approach:** EDA
-
----
-
 <p align="left">
   <img src="Images/Used%20Car.jpg" alt="Used Car" width="300">
 </p>
